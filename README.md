@@ -32,3 +32,7 @@ node main.ts
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built for the [Cutest Dog Picture Showdown](https://make.fun/bounty/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d) on [make.fun](https://make.fun/?ref=sqj6a0rx).
